@@ -1,3 +1,17 @@
+<br clear="both">
+
+<h2 data-importer="text" align="left">About me</h2>
+
+###
+
+<br clear="both">
+
+<p data-importer="text" align="left">- Game, Software & Fullstack Developer</p>
+
+###
+
+<br clear="both">
+
 <h2 data-importer="text" align="left">Techs</h2>
 
 ###
@@ -22,5 +36,13 @@
   <img src="https://raw.githubusercontent.com/GabrielOlivierDEV/GabrielOlivierDEV/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false&order=2" height="150" alt="languages graph"  />
   <img src="https://raw.githubusercontent.com/GabrielOlivierDEV/GabrielOlivierDEV/activity-graph-output/activity-graph.svg?radius=16&theme=tokyo-night&area=true&order=5" height="300" alt="activity-graph graph"  />
 </div>
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielOlivierDEV/GabrielOlivierDEV/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GabrielOlivierDEV/GabrielOlivierDEV/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/GabrielOlivierDEV/GabrielOlivierDEV/pacman-output/galaga-contribution-graph.svg?game=galaga">
+</picture>
 
 ###
