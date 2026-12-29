@@ -4,13 +4,9 @@
 
 ###
 
-<br clear="both">
-
 <p data-importer="text" align="left">- Game, Software & Fullstack Developer</p>
 
 ###
-
-<br clear="both">
 
 <h2 data-importer="text" align="left">Techs</h2>
 
