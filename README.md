@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">- Game, Software & Fullstack Developer</p>
+<p data-importer="text" align="left">- Game, Software & Fullstack Developer!</p>
 
 ###
 
